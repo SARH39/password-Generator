@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="index.css">
+        <meta charset="utf-8"/>
+    </head>
+    <body class="border-style">
+        <div>
+            <!--header section-->
+            <div>
+                <h1>Generate a<br> <span class="text-styling">random password</span></h1>
+                <p class="gray-color">Never use an insecure password again.</p>
+            </div>
+            <!--button generate section-->
+            <button  id="passwordGenerate-el">Generate passwords</button>
+            <!--setting password section-->
+            <div id="setting-section" class="border-style">
+                <div>
+                    <div>
+                        <div class="flex-elementes">
+                            <p>Length</p>
+                            <p id="range-number-el" class="border-style"></p>
+                        </div>
+                        <input class="" id="length-bar" type="range" min="8" max="32" >
+                    </div>
+                    <div>
+                        <label  class="gray-color grow-text" for="symbol-checkbox">
+                            <input  type="checkbox" id="symbol-checkbox">
+                            Symbols(!@#...)
+                        </label>
+                        <label class="gray-color grow-text" for="number-checkbox">
+                            <input type="checkbox" id="number-checkbox">
+                            Numbers(0-9)
+                        </label>  
+                    </div> 
+                </div>
+            </div>
+            <!--password-section-->
+            <div id="password-section" class="flex-elementes">
+                <input type="text" id="first-password-el"  placeholder="••••••••••••" readonly class="border-style password-output"/>
+                <input type="text" class="border-style password-output " id="second-password-el" readonly placeholder="••••••••••••"/>
+                <!-- <p class="border-style password-output" id="second-password-el" class="">••••••••••••</p> -->
+            </div>
+            <script src="index.js"></script>
+        </div>
+    </body>
+</html>

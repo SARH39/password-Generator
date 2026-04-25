@@ -1,0 +1,129 @@
+html{
+    background-color: #030712;
+    display:flex;
+    justify-content: center;
+    padding:80px;
+    height: 600px;
+    /* min-width: 200px; */
+}
+
+body {
+    margin: 0;
+    padding:50px;
+    font-family: "Inter", sans-serif;
+    background-color: #111827;
+    color:white;
+    width: 448px;
+    min-height: 460px;
+    min-width:400px;
+    
+}
+
+button{
+    margin-top:10px;
+    color:white;
+    background-color: #4e46e5;
+    width: 100%;
+    height: 48px;
+    border:none;
+    border-radius:5px;
+    box-shadow: 0px 1px 5px #4F46E5;
+    transition:  0.5s ease;
+    font-size:medium;
+    font-weight: bold;
+}
+button:hover{
+    scale:102%;
+    transition: 0.3s ease;
+    background-color: #6a63ed;
+}
+
+#length-bar{
+    appearance: none;
+    height: 2px;
+    width: 100%;
+    margin-bottom:20px;
+    /* background-color: transparent; */
+    border:none;
+    border-radius:4px;
+    background-color: #8B5CF6;
+    /* color:#8B5CF6; */
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  border:none;
+  margin: 0;
+}
+
+ 
+#setting-section{
+    margin:25px 0px;
+    background-color:#030712 ;
+    padding: 20px 30px;
+    /* color:#9CA3AF; */
+    
+}
+
+
+#password-section{
+    /* border-top: 1px solid black; */
+    margin-top: 40px;
+    
+}
+
+#range-number-el{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    width:25px;
+    height: 25px;
+    border-radius: 3px;
+    color:#8B5CF6;
+}
+
+.gray-color{
+    color: #9CA3AF;
+    transition: 0.5s ease;
+
+}
+
+.text-styling{
+    color:#818CF8;
+}
+
+
+
+.border-style{
+    border:2px solid rgb(31 41 55 / var(--tw-border-opacity, 1));
+    border-radius:20px;
+}
+
+.password-output{
+    text-align: center;
+    width: 213px;
+    height:51px;
+    /* margin-top: -15px; */
+    background-color:#030712bc ;
+    border-radius: 10px;
+    color:#8B5CF6;
+
+    
+}
+
+.grow-text:hover{
+    color:white;
+    transition: 0.5s ease;
+}
+
+.flex-elementes{
+    display:flex;
+    justify-content: space-between;
+}
+
+.test{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
